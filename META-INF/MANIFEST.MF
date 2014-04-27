@@ -1,0 +1,10 @@
+Manifest-Version: 1.0
+Bundle-ManifestVersion: 2
+Bundle-Name: List_extensions
+Bundle-SymbolicName: list_extensions; singleton:=true
+Bundle-Version: 1.0.0.qualifier
+Bundle-Vendor: mckelvym
+Require-Bundle: org.apache.log4j;bundle-version="1.2.17",
+ guava;bundle-version="16.0.1",
+ gnu.getopt;bundle-version="1.0.14"
+Bundle-RequiredExecutionEnvironment: JavaSE-1.7
