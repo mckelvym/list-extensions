@@ -44,8 +44,9 @@ public class App
 		}
 
 		final Set<String> extensions = Sets.newTreeSet();
-		final FluentIterable<File> files = Files.fileTreeTraverser()
-				.preOrderTraversal(new File(".")).filter(new Predicate<File>()
+		final FluentIterable<File> files = FluentIterable
+				.from(Files.fileTraverser().depthFirstPreOrder(new File(".")))
+				.filter(new Predicate<File>()
 				{
 					@Override
 					public boolean apply(final File p_File)
