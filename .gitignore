@@ -1,1 +1,6 @@
 /bin
+/build/
+/lib/
+.DS_Store
+.idea
+*~
